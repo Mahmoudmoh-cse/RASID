@@ -97,15 +97,14 @@ The team already developed a functional prototype dashboard, integrated CoastSat
 
 ```text
 Rasid/
-├── backend/              # FastAPI services, AI integration, and data APIs
-├── frontend/             # Interactive coastal monitoring dashboard
-├── data/                 # Sample or processed data placeholders
-├── docs/                 # Architecture, research, and planning documents
-├── README.md
-└── .gitignore
+|-- backend/              # FastAPI services, AI integration, and data APIs
+|-- frontend/             # Interactive coastal monitoring dashboard
+|-- data/                 # Sample or processed data placeholders
+|-- docs/                 # Architecture, research, and planning documents
+|-- README.md
+`-- .gitignore
 ```
 
 ## Architecture
 
 The detailed architecture will be added later in [`docs/architecture.md`](docs/architecture.md).
-
