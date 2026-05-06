@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.next/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Data artifacts
+*.tif
+*.tiff
+*.nc
+*.h5
+*.hdf5
+*.geojson
+*.shp
+*.dbf
+*.shx
+*.prj
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
